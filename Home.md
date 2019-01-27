@@ -7,8 +7,10 @@
 * Add a tag (-x) that lets users search scan download pdfs files (no URL argument needed)
 * Add a tag (-z) that lets users scan several websites at once
 * Add a tag (-w) that lets users select which directory that should be scanned
+* Add a tag (-e) that lets users select a specific pdf from a website/desktop
 
 ### Intermediate
+* Add tests for base functionality.
 * As A user I would like to search with regex
 * As A user I would like to see what page in a specific pdf file a certain keyword was found.
 
