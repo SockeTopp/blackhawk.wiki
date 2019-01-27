@@ -3,7 +3,8 @@
 # Contribute
 
 ### Easy
-* Add recursive depth in wget.
+* Add a tag (-y) that lets users decide which recursive depth wget will use.
+* Add a tag (-x) that lets users search scan download pdfs files (no URL argument needed)
 
 ### Intermediate
 * As A user I would like to search with regex
