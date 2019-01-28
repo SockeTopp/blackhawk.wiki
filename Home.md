@@ -8,6 +8,7 @@
 * Add a tag (-z) that lets users scan several websites at once
 * Add a tag (-w) that lets users select which directory that should be scanned
 * Add a tag (-e) that lets users select a specific pdf from a website/desktop
+* Fix so that the search is not case sensitive
 
 ### Intermediate
 * Add tests for base functionality.
