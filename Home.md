@@ -10,6 +10,7 @@
 * Add a tag (-e) that lets users select a specific pdf from a website/desktop
 * Fix so that the search is not case sensitive
 * Fix so that it supports long sentences as search keywords such as "Compiler Construction" and not just "Compiler".
+* Fix so that files that are downloaded and contain keyword are not deleted from disk
 
 ### Intermediate
 * Add tests for base functionality.
